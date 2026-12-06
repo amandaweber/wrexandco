@@ -1,0 +1,131 @@
+<!--Amanda Weber, CIS 135 Final Project-->
+
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+            <!-- Link to external CSS stylesheet -->
+            <link rel="stylesheet" href="style.css">
+
+            <!-- Link to external JavaScript file -->
+            <script src="script.js" defer></script>
+
+            <title>Care &amp; Grooming</title>
+        </head>
+
+        <body>
+            <!-- This is my website header -->
+            <header>
+                <h1>Wrex &amp; Co.</h1>
+            </header>
+
+            <!-- navigation, same on all pages -->
+            <nav class="navmenu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="care.html">Care &amp; Grooming</a></li>
+                    <li><a href="ruffonomics.html">Ruffonomics</a></li>
+                </ul>
+            </nav>
+
+            <!-- This is my main page content -->
+            <main>
+
+                <!-- care and grooming section-->
+                <section>
+                    <h2>Care &amp; Grooming</h2>
+                    <p>Every dog needs a little TLC, and Wrex is no exception! Here's a look at the grooming routines and care tips we use to keep our handsome pup looking his best and staying happy and healthy.</p>
+
+                    <!-- Grooming photos, used CSS Grid -->
+                    <div class="gallery">
+                        <figure>
+                            <img src="images/wrexbath.jpg" alt="Wrex waiting outside the glass door after his bath">
+                            <figcaption>A summer bath with a side of attitude.</figcaption>
+                        </figure>
+
+                        <figure>
+                            <img src="images/wrexbrushing.jpg" alt="Wrex wearing a green bandana while having his fur brushed">
+                            <figcaption>Brushing away the evidence of today's adventures.</figcaption>
+                        </figure>
+
+                        <figure>
+                            <img src="images/wrexgroomed.jpg" alt="Wrex sitting proudly wearing his Halloween bandana">
+                            <figcaption>Freshly groomed with a touch of style.</figcaption>
+                        </figure>
+                    </div>
+                </section>
+
+                <!-- grooming schedule using table -->
+                <section>
+                    <h2>Grooming Schedule</h2>
+                    <p>Looking this handsome doesn't happen on its own! Here's a look at Wrex's grooming schedule.</p>
+
+                    <table>
+                        <caption>Wrex's Care &amp; Grooming Schedule</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Task</th>
+                                <th scope="col">Frequency</th>
+                                <th scope="col">Notes</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Brushing</td>
+                                <td>Twice a week</td>
+                                <td>Removes loose fur &amp; keeps his coat looking shiny.</td>
+                            </tr>
+                            <tr>
+                                <td>Bath Time</td>
+                                <td>As needed</td>
+                                <td>Keeps Wrex clean, fresh, &amp; smelling his best!</td>
+                            </tr>
+                            <tr>
+                                <td>Nail Trimming</td>
+                                <td>Once a month</td>
+                                <td>Keeps his nails neat and trimmed for happy paws &amp; comfortable walks.</td>
+                            </tr>
+                            <tr>
+                                <td>Dental Care</td>
+                                <td>Daily</td>
+                                <td>Helps maintain healthy teeth, gums, &amp; fresh doggy kisses!</td>
+                            </tr>
+                            <tr>
+                                <td>Ear Care</td>
+                                <td>Weekly</td>
+                                <td>Check for dirt, unusual odors, or irritation.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <!-- routines and care tips -->
+                <section>
+                    <h2>Routines &amp; Care Tips</h2>
+                    <p>Wrex stays happy and healthy with plenty of exercise, playtime, grooming, and lots of love!</p>
+
+                    <h3>Wrex's Care Tips</h3>
+                    <p>Choose a care topic to learn a helpful tip.</p>
+
+                    <!-- This is the JavaScript care tip buttons -->
+                    <div class="caretips">
+                        <button type="button" id="grooming">Grooming</button>
+                        <button type="button" id="exercise">Exercise</button>
+                        <button type="button" id="nutrition">Nutrition</button>
+
+                        <p id="caretip">Choose a topic above to see a care tip!</p>
+                    </div>
+                </section>
+
+            </main>
+
+            <!-- This is my website footer -->
+            <footer class="footinfo">
+                <p>Powered by paws, treats, and unconditional love.</p>
+                <p>Made with love for Wrex.</p>
+            </footer>
+
+        </body>
+    </html>

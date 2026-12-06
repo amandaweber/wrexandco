@@ -1,0 +1,86 @@
+<!--Amanda Weber, CIS 135 Final Project-->
+
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+            <!-- this is link to the external CSS stylesheet -->
+            <link rel="stylesheet" href="style.css">
+
+            <title>Wrex &amp; Co. Homepage</title>
+        </head>
+
+        <body>
+            <!-- This is my website header -->
+            <header>
+                <h1>Wrex &amp; Co.</h1>
+            </header>
+
+            <!-- navigation, same on all pages -->
+            <nav class="navmenu">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="care.html">Care &amp; Grooming</a></li>
+                        <li><a href="ruffonomics.html">Ruffonomics</a></li>
+                    </ul>
+            </nav>
+
+            <!-- This where I will put my main page content -->
+            <main>
+                <!-- Intro to Wrex, using CSS Grid -->
+                <section class="meetwrex">
+                    <div>
+                        <h2>Meet Wrex</h2>
+                        <p>Welcome to Wrex &amp; Co.! Get to know Wrex, a fun-loving dog with plenty of personality.</p>
+                    </div>
+                    <img src="images/meetwrex.jpg" alt="Wrex smiling in the car wearing a blue Fourth of July bandana with white stars">
+                </section>
+
+                <!-- This will have adventures with photo gallery -->
+                <section>
+                    <h2>Wrex's Adventures</h2>
+                    <p>Life with Wrex is never boring! From his funny moments to his everyday adventures, there's always a story to share.</p>
+                    <div class="gallery">
+                        <figure>
+                            <img src="images/wrexsunglasses.jpg" alt="Wrex sitting on a patterned rug wearing bright orange sunglasses">
+                            <figcaption>A little shade, a lot of attitude.</figcaption>
+                        </figure>
+
+                        <figure>
+                            <img src="images/wrexsnow.jpg" alt="Wrex standing in the snow with a snow-covered nose">
+                            <figcaption>Winter adventures with Wrex.</figcaption>
+                        </figure>
+
+                        <figure>
+                            <img src="images/wrexoutdoors.jpg" alt="Wrex enjoying time outside on the deck">
+                            <figcaption>A little sunshine and a moment to reflect.</figcaption>
+                        </figure>
+                    </div>
+                </section>
+
+                <!-- This will include Wrex video and media -->
+                <section>
+                    <h2>Wrex in Action</h2>
+                    <p>Sometimes pictures just aren't enough! Get a closer look at Wrex through videos and special moments.</p>
+
+                    <video width="406" height="720" controls preload="metadata">
+                        <source src="videos/wrexinaction.mp4" type="video/mp4">
+                        Your browser does not support HTML5 video.
+                    </video>
+                    <!-- Video description, provides accessibility -->
+                    <p>Mom asks Wrex to shake, and he responds by giving her his paw.
+                    Mom then asks Wrex if he loves her, and Wrex responds with
+                    what sounds like "I love you, Mom!"</p>
+                </section>
+            </main>
+
+            <!-- This is my website footer -->
+            <footer class="footinfo">
+                <p>Powered by paws, treats, and unconditional love.</p>
+                <p>Made with love for Wrex.</p>
+            </footer>
+
+        </body>
+    </html>

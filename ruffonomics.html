@@ -1,0 +1,94 @@
+<!--Amanda Weber, CIS 135 Final Project-->
+
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+            <!-- this is link to the external CSS stylesheet -->
+            <link rel="stylesheet" href="style.css">
+
+            <title>Ruffonomics</title>
+        </head>
+
+        <body>
+            <!-- This is my website header -->
+            <header>
+                <h1>Wrex &amp; Co.</h1>
+            </header>
+
+            <!-- navigation, same on all pages -->
+            <nav class="navmenu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="care.html">Care &amp; Grooming</a></li>
+                    <li><a href="ruffonomics.html">Ruffonomics</a></li>
+                </ul>
+            </nav>
+
+            <!-- This is my main page content -->
+            <main>
+
+            <!-- this is Ruffonomics intro -->
+            <section>
+                <h2>Ruffonomics</h2>
+                <p>Every dog has their favorites, and Wrex is no exception! Explore the toys, treats, grooming products, and everyday essentials that have earned his paw of approval.</p>
+
+                <!-- add photo of Wrex with a fav product -->
+            </section>
+
+            <!-- Wrex's favorite products -->
+            <section>
+                <h2>Wrex Approved Products</h2>
+                <p>Tested by us and approved by Wrex! Check out some of his favorite products.</p>
+
+                <!-- Fav prodcuts, CSS Grid -->
+                <div class="products">
+                    <article>
+                        <img src="images/chuckitball.jpg" alt="Wrex lying on the floor with his favorite orange and blue Chuckit ball">
+                        <h3>Chuckit! Ball</h3>
+                        <p>This little orange ball provides endless entertainment and has easily earned the top spot in Wrex's toy collection.</p>
+                    </article>
+
+                    <article>
+                        <img src="images/chuckitlauncher.jpg" alt="Wrex ready to play fetch with the Chuckit! ball launcher">
+                        <h3>Chuckit! Ball Launcher</h3>
+                        <p>The Chuckit! ball launcher makes outdoor adventures even more fun. Longer throws mean more exercise for Wrex and less work for us. It's a win for everyone!</p>
+                    </article>
+
+                    <article>
+                        <img src="images/lionsjersey.jpg" alt="Wrex wearing a blue Detroit Lions jersey and matching hat">
+                        <h3>Detroit Lions Game Day Gear</h3>
+                        <p>From tail wags to touchdowns, Wrex is always ready for football season. His Honolulu blue jersey and matching hat let him show off his Lions pride in style.</p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- website visitor suggestion form -->
+            <section>
+                <h2>Share Your Favorite Products</h2>
+                <p>Have a favorite product or something you'd like Wrex to try? Let us know!</p>
+
+                <form>
+                    <label for="name">Your Name:</label>
+                    <input type="text" id="name" name="name">
+
+                    <label for="suggestion">Product Recommendation:</label>
+                    <textarea id="suggestion" name="suggestion" rows="4"></textarea>
+
+                    <button type="submit">Submit</button>
+                </form>
+            </section>
+
+        </main>
+
+            <!-- This is my website footer -->
+            <footer class="footinfo">
+                <p>Powered by paws, treats, and unconditional love.</p>
+                <p>Made with love for Wrex.</p>
+            </footer>
+
+        </body>
+</html>        
+

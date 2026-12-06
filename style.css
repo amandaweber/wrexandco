@@ -1,0 +1,225 @@
+/* Stylesheet - Amanda Weber, CIS 135 Final Project */
+
+/* Wrex & Co. - Color Palette - generated from coolors.co
+    Dark Navy: #20354B
+    Golden Yellow: #E3B64B
+    Soft Cream: #FFF9EF
+    Dusty Blue: #A8C5D0
+    Charcoal: #303030
+*/
+
+body {
+    background-color: #FFF9EF;
+    color: #303030;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Main content */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Allows images to resize to fit different screen sizes */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Resize video to fit different screen sizes */
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* Header */
+header {
+    background-color: #20354B;
+    color: #FFF9EF;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Nav menu */
+.navmenu {
+    background-color: #A8C5D0;
+    padding: 15px;
+}
+
+/* Uses Flexbox to center navigation links and allows them to wrap */
+.navmenu ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Nav links */
+.navmenu a {
+    color: #20354B;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Footer */
+.footinfo {
+    background-color: #20354B;
+    color: #FFF9EF;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* Meet Wrex, 2 columns with one side text, one side photo */
+.meetwrex {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+}
+
+/* Photos in three columns */
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+/* This removes extra spacing around photos, centers captions */
+.gallery figure {
+    margin: 0;
+    text-align: center;
+}
+
+/* Gallery images same size */
+.gallery img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+}
+
+/* Products in three equal columns */
+.products {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+
+
+/* Table width and borders */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Borders, spacing for table cells */
+th, td {
+    border: 1px solid #20354B;
+    padding: 10px;
+    text-align: left;
+}
+
+/* Background, text color for table headings */
+th {
+    background-color: #20354B;
+    color: #FFF9EF;
+}
+
+
+/* Width of the form */
+form {
+    max-width: 600px;
+}
+
+/* Displays form labels above each field */
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Width, spacing, and borders for form fields */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #20354B;
+    box-sizing: border-box;
+}
+
+
+/* Color, size, and spacing for buttons */
+button {
+    background-color: #20354B;
+    color: #FFF9EF;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Button colors change when the mouse moves over them */
+button:hover {
+    background-color: #E3B64B;
+    color: #20354B;
+}
+
+/* Visible outline for keyboard navigation */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #20354B;
+    outline-offset: 3px;
+}
+
+/* Highlight the care tip that is clicked */
+#caretip {
+    background-color: #A8C5D0;
+    color: #20354B;
+    border: 1px solid #20354B;
+    padding: 15px;
+}
+
+/* Smaller screens adjust to 1 column and stack*/
+@media screen and (max-width: 768px) {
+    .meetwrex {
+    grid-template-columns: 1fr;
+}
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .caretips button {
+        display: block;
+        width: 100%;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .navmenu ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    th, td {
+    padding: 5px;
+}
+}
