@@ -17,15 +17,18 @@
 
         <body>
             <!-- This is my website header -->
-            <header>
+            <header id="top">
+                <!-- Paw print image from Public Domain Vectors https://publicdomainvectors.org/en/free-clipart/Paw-print/37954.html I edited this in GIMP-->
+                <img src="images/pawprint.png" alt="" class="pawprint">
                 <h1>Wrex &amp; Co.</h1>
+                <img src="images/pawprint.png" alt="" class="pawprint">
             </header>
 
             <!-- navigation, same on all pages -->
             <nav class="navmenu">
                 <ul>
                     <li><a href="index.html">Home</a></li>
-                    <li><a href="care.html">Care &amp; Grooming</a></li>
+                    <li><a href="care.html" class="currentpage">Care &amp; Grooming</a></li>
                     <li><a href="ruffonomics.html">Ruffonomics</a></li>
                 </ul>
             </nav>
@@ -36,7 +39,11 @@
                 <!-- care and grooming section-->
                 <section>
                     <h2>Care &amp; Grooming</h2>
-                    <p>Every dog needs a little TLC, and Wrex is no exception! Here's a look at the grooming routines and care tips we use to keep our handsome pup looking his best and staying happy and healthy.</p>
+                    <p class="tagline">A little TLC goes a long way!</p>
+
+                    <p>Every dog needs a little TLC, and Wrex is no exception! Wrex is not a fan of baths. All I have to do is say the word "bath," and he goes into hiding! However, once his bath is done, he loves running around and prancing like he is showing off how handsome he looks!</p>
+
+                    <p>Wrex sheds quite a bit, but thankfully, he absolutely loves being brushed! Of course, his favorite part of grooming is getting his bone afterward. He runs around showing it off and flipping it into the air. It is pretty entertaining to watch!</p>
 
                     <!-- Grooming photos, used CSS Grid -->
                     <div class="gallery">
@@ -60,7 +67,8 @@
                 <!-- grooming schedule using table -->
                 <section>
                     <h2>Grooming Schedule</h2>
-                    <p>Looking this handsome doesn't happen on its own! Here's a look at Wrex's grooming schedule.</p>
+                    <p class="tagline">Looking this handsome doesn't happen on its own!</p>
+                    <p>Here's a look at Wrex's grooming routine and what we do to keep him looking and feeling his best.</p>
 
                     <table>
                         <caption>Wrex's Care &amp; Grooming Schedule</caption>
@@ -99,30 +107,63 @@
                             </tr>
                         </tbody>
                     </table>
-                </section>
 
-                <!-- routines and care tips -->
-                <section>
-                    <h2>Routines &amp; Care Tips</h2>
-                    <p>Wrex stays happy and healthy with plenty of exercise, playtime, grooming, and lots of love!</p>
-
-                    <h3>Wrex's Care Tips</h3>
-                    <p>Choose a care topic to learn a helpful tip.</p>
-
-                    <!-- This is the JavaScript care tip buttons -->
-                    <div class="caretips">
-                        <button type="button" id="grooming">Grooming</button>
-                        <button type="button" id="exercise">Exercise</button>
-                        <button type="button" id="nutrition">Nutrition</button>
-
-                        <p id="caretip">Choose a topic above to see a care tip!</p>
+                    <div class="pagelink">
+                        <p>Curious about the products we use to keep Wrex looking and feeling his best?</p>
+                        <a href="ruffonomics.html">Explore Wrex's Favorite Products!</a>
                     </div>
                 </section>
 
+                <!-- Interactive care tips for dog owners -->
+                <section>
+                    <h2>Helpful Tips for Dog Owners</h2>
+                    <p class="tagline">Making life a little easier for you and your pup!</p>
+                    <p>From everyday care to common challenges, discover helpful ways to keep your dog happy, healthy, and comfortable. Choose a topic below to learn more!</p>
+
+                    <!-- Care tip categories and buttons -->
+                    <div class="caretips">
+                        <div>
+                                <h3>Grooming &amp; Hygiene</h3>
+                                <button type="button" id="bath">Bath Time</button>
+                                <button type="button" id="brushing">Brushing &amp; Shedding</button>
+                                <button type="button" id="hygiene">Nail, Dental &amp; Ear Care</button>
+                            </div>
+
+                            <div>
+                                <h3>Health &amp; Wellness</h3>
+                                <button type="button" id="nutrition">Nutrition</button>
+                                <button type="button" id="exercise">Exercise &amp; Play</button>
+                                <button type="button" id="seasonal">Seasonal Care</button>
+                            </div>
+
+                            <div>
+                                <h3>Behavior &amp; Training</h3>
+                                <button type="button" id="training">Training &amp; Rewards</button>
+                                <button type="button" id="anxiety">Fear &amp; Anxiety</button>
+                                <button type="button" id="leash">Leash Walking</button>
+                            </div>
+                    </div>
+
+                    <!-- Displays the selected care tips -->
+                    <div class="tipbox">
+                        <h3 id="tiptitle">Helpful Care Tips</h3>
+                        <p id="caretip">Choose a topic above to discover helpful tips!</p>
+                        <ul>
+                            <li id="tipone">Make care routines a positive experience.</li>
+                            <li id="tiptwo">Be patient with your dog.</li>
+                            <li id="tipthree">Reward good behavior.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Link to top of the page -->
+                <p class="backtotop"><a href="#top">Back to Top</a></p>
             </main>
 
             <!-- This is my website footer -->
             <footer class="footinfo">
+                <img src="images/pawprint.png" alt="" class="smallpaw">
+                <img src="images/pawprint.png" alt="" class="bigpaw">
                 <p>Powered by paws, treats, and unconditional love.</p>
                 <p>Made with love for Wrex.</p>
             </footer>

@@ -14,16 +14,19 @@
 
         <body>
             <!-- This is my website header -->
-            <header>
+            <header id="top">
+                <!-- Paw print image from Public Domain Vectors https://publicdomainvectors.org/en/free-clipart/Paw-print/37954.html I edited this in GIMP-->
+                <img src="images/pawprint.png" alt="" class="pawprint">
                 <h1>Wrex &amp; Co.</h1>
+                <img src="images/pawprint.png" alt="" class="pawprint">
             </header>
 
             <!-- navigation, same on all pages -->
             <nav class="navmenu">
                 <ul>
                     <li><a href="index.html">Home</a></li>
-                    <li><a href="care.html">Care &amp; Grooming</a></li>
-                    <li><a href="ruffonomics.html">Ruffonomics</a></li>
+                    <li><a href="care.html" >Care &amp; Grooming</a></li>
+                    <li><a href="ruffonomics.html" class="currentpage">Ruffonomics</a></li>
                 </ul>
             </nav>
 
@@ -33,58 +36,119 @@
             <!-- this is Ruffonomics intro -->
             <section>
                 <h2>Ruffonomics</h2>
-                <p>Every dog has their favorites, and Wrex is no exception! Explore the toys, treats, grooming products, and everyday essentials that have earned his paw of approval.</p>
+                <p class="tagline">Because spoiling your pup is serious business!</p>
+                <p>If you're anything like us, your dog is a little spoiled! Over the years, we have tried quite a few products, and some have definitely become favorites in our household. Here are some of our favorite finds, along with links to where you can find them for your own pup!</p>
 
-                <!-- add photo of Wrex with a fav product -->
-            </section>
+                <h3>Wrex's Top 3</h3>
+                <p class="tagline">These have definitely earned his paw of approval!</p>
 
-            <!-- Wrex's favorite products -->
-            <section>
-                <h2>Wrex Approved Products</h2>
-                <p>Tested by us and approved by Wrex! Check out some of his favorite products.</p>
-
-                <!-- Fav prodcuts, CSS Grid -->
+                <!-- Favorite products, used CSS Grid -->
                 <div class="products">
                     <article>
                         <img src="images/chuckitball.jpg" alt="Wrex lying on the floor with his favorite orange and blue Chuckit ball">
-                        <h3>Chuckit! Ball</h3>
+                        <h4>Chuckit! Ball</h4>
                         <p>This little orange ball provides endless entertainment and has easily earned the top spot in Wrex's toy collection.</p>
+                        <p class="productlinks"><a href="https://www.chewy.com/chuckit-ultra-rubber-ball-tough-dog/dp/38371" target="_blank" rel="noopener">Shop Chuckit! Ball at Chewy</a></p>
                     </article>
 
                     <article>
-                        <img src="images/chuckitlauncher.jpg" alt="Wrex ready to play fetch with the Chuckit! ball launcher">
-                        <h3>Chuckit! Ball Launcher</h3>
+                        <img src="images/chuckitlauncher.jpg" alt="Wrex ready to play fetch with the Chuckit ball launcher">
+                        <h4>Chuckit! Ball Launcher</h4>
                         <p>The Chuckit! ball launcher makes outdoor adventures even more fun. Longer throws mean more exercise for Wrex and less work for us. It's a win for everyone!</p>
+                        <p class="productlinks"><a href="https://www.chewy.com/chuckit-sport-launcher-interactive/dp/4833422" target="_blank">Shop Chuckit! Launcher at Chewy</a></p>
                     </article>
 
                     <article>
                         <img src="images/lionsjersey.jpg" alt="Wrex wearing a blue Detroit Lions jersey and matching hat">
-                        <h3>Detroit Lions Game Day Gear</h3>
+                        <h4>Detroit Lions Game Day Gear</h4>
                         <p>From tail wags to touchdowns, Wrex is always ready for football season. His Honolulu blue jersey and matching hat let him show off his Lions pride in style.</p>
+                        <!-- Detroit Lions product links add like this to be able to have buttons side by side -->
+                        <div class="lionsgear">
+                            <a href="https://www.chewy.com/pets-first-nfl-detroit-lions/dp/4877758" target="_blank">Shop Lions Hat</a>
+                            <a href="https://www.chewy.com/pets-first-nfl-player-dog-jersey/dp/1503638" target="_blank">Shop Lions Jersey</a>
+                        </div>
                     </article>
+                </div>
+
+                <h3 class="moreproducts">More Wrex Approved Finds</h3>
+                <p class="tagline">A few more favorites that have earned a spot in our home!</p>
+
+                <!-- Other fav products, used CSS Grid -->
+                <div class="products">
+                    <article>
+                        <img src="images/merrick.jpg" alt="Can of Merrick Cowboy Cookout wet dog food">
+                        <h4>Merrick Wet Dog Food</h4>
+                        <p>The Cowboy Cookout recipe includes beef, carrots, green beans, and apples in gravy. It's a great way to add a little variety to mealtime!</p>
+                        <p class="productlinks"><a href="https://www.chewy.com/merrick-grain-free-wet-dog-food/dp/171600" target="_blank">Shop Merrick Wet Food at Chewy</a></p>
+                    </article>
+
+                    <article>
+                        <img src="images/merrickdry.jpg" alt="Wrex sitting next to his bag of Merrick dry dog food">
+                        <h4>Merrick Dry Dog Food</h4>
+                        <p>Another favorite in our household is Merrick's Limited Ingredient Lamb and Sweet Potato recipe. After all, good food is an important part of keeping our pups happy and healthy!</p>
+                        <p class="productlinks"><a href="https://www.chewy.com/merrick-grain-free-dry-dog-food-real/dp/227214" target="_blank">Shop Merrick Dry Food at Chewy</a></p>
+                    </article>
+
+                    <article>
+                        <img src="images/cookies.jpg" alt="Packages of Three Dog Bakery sandwich cookies">
+                        <h4>Three Dog Bakery Cookies</h4>
+                        <p>Who says cookies are just for humans? These Lick 'n Crunch cookies look like sandwich cookies but are made just for dogs. Of course, Wrex is always up for a treat!</p>
+                        <p class="productlinks"><a href="https://www.chewy.com/three-dog-bakery-lick-n-crunch/dp/126877" target="_blank">Shop Dog Cookies at Chewy</a></p>
+                    </article>
+
+                    <article>
+                        <img src="images/dogbed.jpg" alt="Wrex relaxing on his black elevated dog bed">
+                        <h4>Elevated Dog Cot</h4>
+                        <p>Even an energetic pup needs a little downtime! This cot-style dog bed keeps Wrex off the ground and gives him a comfortable place to relax.</p>
+                        <p class="productlinks"><a href="https://www.amazon.com/dp/B0D3H1P49N" target="_blank">Shop Dog Cot on Amazon</a></p>
+                    </article>
+
+                    <article>
+                        <img src="images/buttons.jpg" alt="Colorful dog communication buttons">
+                        <h4>Dog Communication Buttons</h4>
+                        <p>Teaching Wrex how to communicate has been a lot of fun! These recordable buttons are a creative way to teach your dog how to tell you what they want.</p>
+                        <p class="productlinks"><a href="https://www.amazon.com/stores/MewooFun-MoreFunforPets/page/891A7CF8-893C-401F-9053-8333EE024BE5" target="_blank">Shop MewooFun on Amazon</a></p>
+                    </article>
+
+                    <article>
+                        <img src="images/harness.jpg" alt="Wrex standing outside wearing his blue Arcadia Trail harness">
+                        <h4>Arcadia Trail Dog Harness</h4>
+                        <p>With Wrex's love for the outdoors, a good harness is a must! This adjustable, quick-dry harness is great for walks and outdoor adventures.</p>
+                        <p class="productlinks"><a href="https://www.petsmart.com/dog/collars-harnesses-and-leashes/harnesses/arcadia-trail-quick-dry-dog-harness-reflective-thread-adjustable-multiple-colors-and-sizes-88196.html" target="_blank">Shop Harness at PetSmart</a></p>
+                    </article>
+                </div>
+
+                <div class="pagelink">
+                    <p>Looking for ways to make caring for your pup a little easier?</p>
+                    <a href="care.html">Explore Our Helpful Care Tips!</a>
                 </div>
             </section>
 
             <!-- website visitor suggestion form -->
-            <section>
+            <section class="recommendation">
                 <h2>Share Your Favorite Products</h2>
-                <p>Have a favorite product or something you'd like Wrex to try? Let us know!</p>
+                <p class="tagline">We're always looking for new things for Wrex to try!</p>
+                <p>Have a favorite dog product? Tell us what it is and why your pup loves it!</p>
 
                 <form>
-                    <label for="name">Your Name:</label>
-                    <input type="text" id="name" name="name">
+                    <label for="name">Your Name (required):</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
 
-                    <label for="suggestion">Product Recommendation:</label>
-                    <textarea id="suggestion" name="suggestion" rows="4"></textarea>
+                    <label for="suggestion">Product Recommendation (required):</label>
+                    <textarea id="suggestion" name="suggestion" rows="4" required></textarea>
 
-                    <button type="submit">Submit</button>
+                    <button type="submit">Submit Recommendation</button>
                 </form>
             </section>
 
+                <!-- Link to top of the page -->
+                <p class="backtotop"><a href="#top">Back to Top</a></p>            
         </main>
 
             <!-- This is my website footer -->
             <footer class="footinfo">
+                <img src="images/pawprint.png" alt="" class="smallpaw">
+                <img src="images/pawprint.png" alt="" class="bigpaw">
                 <p>Powered by paws, treats, and unconditional love.</p>
                 <p>Made with love for Wrex.</p>
             </footer>

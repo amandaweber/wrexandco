@@ -14,26 +14,35 @@
 
         <body>
             <!-- This is my website header -->
-            <header>
+            <header id="top">
+                <!-- Paw print image from Public Domain Vectors https://publicdomainvectors.org/en/free-clipart/Paw-print/37954.html I edited this in GIMP-->
+                <img src="images/pawprint.png" alt="" class="pawprint">
                 <h1>Wrex &amp; Co.</h1>
+                <img src="images/pawprint.png" alt="" class="pawprint">
             </header>
 
             <!-- navigation, same on all pages -->
             <nav class="navmenu">
                     <ul>
-                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html" class="currentpage">Home</a></li>
                         <li><a href="care.html">Care &amp; Grooming</a></li>
                         <li><a href="ruffonomics.html">Ruffonomics</a></li>
                     </ul>
             </nav>
 
-            <!-- This where I will put my main page content -->
+            <!-- This is main page content -->
             <main>
                 <!-- Intro to Wrex, using CSS Grid -->
                 <section class="meetwrex">
                     <div>
                         <h2>Meet Wrex</h2>
-                        <p>Welcome to Wrex &amp; Co.! Get to know Wrex, a fun-loving dog with plenty of personality.</p>
+                        <p class="tagline">A fun-loving pup with a big personality!</p>
+
+                        <p>Wrex is a 45-pound Jackador (a mix between a Jack Russell Terrier and a Labrador Retriever). He has all the energy of a Jack Russell Terrier with the loving and playful personality of a Labrador Retriever. He really is the best of both worlds!</p>
+                        
+                        <p>Wrex's story began in Texas, where he was rescued from a puppy mill. We were told he was born in November 2019, and in February 2020, we welcomed him into our family.</p>
+
+                        <p>It's hard to believe he is already seven years old! Life with Wrex is never boring, and he certainly knows how to keep us entertained.</p>
                     </div>
                     <img src="images/meetwrex.jpg" alt="Wrex smiling in the car wearing a blue Fourth of July bandana with white stars">
                 </section>
@@ -41,7 +50,12 @@
                 <!-- This will have adventures with photo gallery -->
                 <section>
                     <h2>Wrex's Adventures</h2>
-                    <p>Life with Wrex is never boring! From his funny moments to his everyday adventures, there's always a story to share.</p>
+                    <p class="tagline">Life is better with a little adventure!</p>
+
+                    <p>Wrex absolutely loves being outside! His favorite thing to do is play fetch, and it is crazy how fast he can run! He also enjoys hanging out with us by the campfire, laying in the sun, and playing in the snow. He will literally stick his entire face under the snow, which is pretty funny to watch!</p>
+
+                    <p>When Wrex is inside, he loves playing with all of his toys and is quite the cuddle pup! We have also been working on teaching him how to talk, which has been a lot of fun. He LOVES his treats and will do just about anything for one!</p>
+                    
                     <div class="gallery">
                         <figure>
                             <img src="images/wrexsunglasses.jpg" alt="Wrex sitting on a patterned rug wearing bright orange sunglasses">
@@ -58,26 +72,40 @@
                             <figcaption>A little sunshine and a moment to reflect.</figcaption>
                         </figure>
                     </div>
+
+                    <div class="pagelink">
+                        <p>Curious about Wrex's favorite toys and treats?</p>
+                        <a href="ruffonomics.html">Explore Wrex's Favorite Finds!</a>
+                    </div>
+
                 </section>
 
-                <!-- This will include Wrex video and media -->
-                <section>
-                    <h2>Wrex in Action</h2>
-                    <p>Sometimes pictures just aren't enough! Get a closer look at Wrex through videos and special moments.</p>
-
-                    <video width="406" height="720" controls preload="metadata">
+                <!-- Wrex video/media -->
+                <section class="wrexaction">
+                    <video width="1280" height="720" controls preload="metadata">
                         <source src="videos/wrexinaction.mp4" type="video/mp4">
                         Your browser does not support HTML5 video.
                     </video>
-                    <!-- Video description, provides accessibility -->
-                    <p>Mom asks Wrex to shake, and he responds by giving her his paw.
-                    Mom then asks Wrex if he loves her, and Wrex responds with
-                    what sounds like "I love you, Mom!"</p>
+
+                    <div>
+                        <h2>Wrex in Action</h2>
+                        <p class="tagline">Who says dogs can't talk?</p>
+
+                        <p>We have been working with Wrex on learning how to talk. He already knows how to shake, and now we are working on getting him to say "I love you!" Of course, having a treat helps!</p>
+
+                        <h3>Video Transcript</h3>
+                        <p>Wrex starts a conversation by saying what sounds like "I love you, Mom!" Mom responds with "I love you," and the two continue saying it back and forth.</p>
+                    </div>
                 </section>
+
+                <!-- Link to top of the page -->
+                <p class="backtotop"><a href="#top">Back to Top</a></p>
             </main>
 
             <!-- This is my website footer -->
             <footer class="footinfo">
+                 <img src="images/pawprint.png" alt="" class="smallpaw">
+                 <img src="images/pawprint.png" alt="" class="bigpaw">
                 <p>Powered by paws, treats, and unconditional love.</p>
                 <p>Made with love for Wrex.</p>
             </footer>
